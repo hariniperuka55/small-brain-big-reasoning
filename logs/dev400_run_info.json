@@ -1,0 +1,22 @@
+{
+ "n_params": 1720574976,
+ "base_model": "/kaggle/working/w32/base",
+ "adapter": "/kaggle/working/w32/adapter",
+ "weight_sha256": {
+  "/kaggle/working/w32/base/model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+  "/kaggle/working/w32/base/model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9",
+  "/kaggle/working/w32/adapter/adapter_model.safetensors": "2f432d67e9b6ed86e86570cc905a9896d0395cdd3c5ea6e37aa7a5a1ecb12109"
+ },
+ "n_puzzles": 400,
+ "n_answered": 400,
+ "mean_generated_tokens": 163.26,
+ "replicas": 2,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "python": "3.13.16",
+ "wall_seconds": 276.6
+}

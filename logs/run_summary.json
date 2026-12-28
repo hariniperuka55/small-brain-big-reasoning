@@ -1,0 +1,12 @@
+{
+ "gpus": [
+  "Tesla T4"
+ ],
+ "wall_seconds": 980,
+ "gpu_hours": 0.272,
+ "global_steps": 125,
+ "weight_sha256": {
+  "adapter/adapter_model.safetensors": "2f432d67e9b6ed86e86570cc905a9896d0395cdd3c5ea6e37aa7a5a1ecb12109"
+ },
+ "train_loss": 0.3460624408721924
+}
