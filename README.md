@@ -3,7 +3,7 @@
 Innov-AI-tion, Elan & nVision 2027, IIT Hyderabad
 
 **Team:** edoc-decode (p.harini, t.priyadharshini)  
-**Demo video:** [video link]  
+**Demo video:** [Watch Demo](https://youtu.be/CYUgBXFoCcE)  
 **Technical report:** [report.pdf](report.pdf)
 
 ## What it does
